@@ -14,12 +14,6 @@ A high school student based in Sweden specializing in **Computers & Information 
 
 ---
 
-## 🛠 Tech Stack & Tools
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | HTML5 and CSS3 |
-
 ---
 
 ## 📌 Featured Projects
